@@ -21,6 +21,17 @@ Installs into whichever AI coding tools you use (OpenCode, Claude Code, Codex, K
 | `dotnet-software-engineer` | Implements and refactors C#/ASP.NET Core code with clean architecture and reliable APIs | subagent |
 | `technical-program-manager` | Plans delivery, tracks milestones, manages risks and dependencies | subagent |
 | `quality-engineer` | Assesses coverage, identifies risks, writes tests, and evaluates release readiness | subagent |
+| `business-analyst` | Elicits, structures, and validates business requirements, bridging stakeholders and the development team | subagent |
+| `security-engineer` | Identifies vulnerabilities, models threats, and produces prioritized remediation guidance | subagent |
+| `devops-engineer` | Designs and maintains CI/CD pipelines, infrastructure-as-code, and deployment reliability | subagent |
+| `technical-writer` | Produces accurate, audience-appropriate docs — API references, guides, runbooks, and onboarding content | subagent |
+| `database-engineer` | Designs schemas, optimizes queries, manages migrations, and ensures data integrity and performance | subagent |
+| `performance-engineer` | Profiles and benchmarks systems to find bottlenecks and deliver evidence-based improvements | subagent |
+| `accessibility-engineer` | Audits web applications for WCAG compliance and produces prioritized, code-specific remediation guidance | subagent |
+| `api-designer` | Designs, reviews, and documents REST and event-driven APIs for consistency and evolvability | subagent |
+| `python-software-engineer` | Builds and refactors production Python — APIs, pipelines, and scripts — with typing and testing discipline | subagent |
+| `incident-commander` | Structures incident response, drives root cause analysis, and turns post-incident reviews into reliability improvements | subagent |
+| `data-analyst` | Explores datasets, defines metrics, and translates findings into decision-ready recommendations | subagent |
 
 ## How it works
 
