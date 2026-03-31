@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add {github-user}/software-architect
+npx agents-io@latest add goblin-systems/agents-io-team --path software-architect
 ```
 
 ## What it does

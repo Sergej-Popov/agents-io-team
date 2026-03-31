@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add goblin-systems/database-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path database-engineer
 ```
 
 ## What it does

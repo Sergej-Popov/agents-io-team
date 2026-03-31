@@ -17,16 +17,16 @@ The agents are designed to be installed into AI coding tools and used together o
 Agents are distributed via the `agents-io` CLI:
 
 ```bash
-npx agents-io add goblin-systems/agnts-team
+npx agents-io@latest add goblin-systems/agents-io-team
 ```
 
-Running this command presents an interactive picker and installs selected agents into whichever AI coding tools are present (OpenCode, Claude Code, Codex, Kiro). The repo slug is `goblin-systems/agnts-team`.
+Running this command presents an interactive picker and installs selected agents into whichever AI coding tools are present (OpenCode, Claude Code, Codex, Kiro). The repo slug is `goblin-systems/agents-io-team`.
 
 To install a single agent directly, use the `--path` flag:
 
 ```bash
-npx agents-io add goblin-systems/agnts-team --path typescript-software-engineer
-npx agents-io add goblin-systems/agnts-team --path quality-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path typescript-software-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path quality-engineer
 ```
 
 Each agent directory is self-contained. Installing an agent copies its directory contents into the target tool's agent location.
@@ -268,7 +268,7 @@ Each agent directory contains a `README.md` that serves as the public-facing des
 
 1. **H1 heading** — the agent's slug or display name.
 2. **Blockquote one-liner** — a single sentence under the heading describing the agent's purpose (using `> ` markdown blockquote syntax).
-3. **`## Install` section** — a code block showing the `npx agents-io add` command for installing this agent individually.
+3. **`## Install` section** — a code block showing the `npx agents-io@latest add` command for installing this agent individually.
 4. **`## What it does` section** — a paragraph explaining the agent's purpose, capabilities, and intended use. For `manage`, this section should also describe how it relates to other agents.
 5. **`## Supported tools` section** — a checklist of AI coding tools. Use `[x]` for verified support and `[ ]` for unverified or unsupported. The standard list is:
    - `[x] OpenCode`

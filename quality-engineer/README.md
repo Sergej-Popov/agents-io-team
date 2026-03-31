@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add {github-user}/quality-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path quality-engineer
 ```
 
 ## What it does

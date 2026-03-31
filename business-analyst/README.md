@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add {github-user}/business-analyst
+npx agents-io@latest add goblin-systems/agents-io-team --path business-analyst
 ```
 
 ## What it does

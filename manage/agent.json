@@ -2,6 +2,10 @@
   "color": "#E06C75",
   "model": "",
   "opencode": {},
-  "claude-code": {},
-  "kiro": {}
+  "claude-code": {
+    "tools": "Read, Glob, Grep, Bash, Write, Edit, Agent"
+  },
+  "kiro": {
+    "tools": ["read", "write", "shell", "delegate", "use_subagent"]
+  }
 }

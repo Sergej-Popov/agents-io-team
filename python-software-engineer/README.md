@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add goblin-systems/python-software-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path python-software-engineer
 ```
 
 ## What it does

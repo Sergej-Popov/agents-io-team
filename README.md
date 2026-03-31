@@ -1,14 +1,16 @@
-# agnts-team
+# agents-io-team
 
 A software delivery team as AI coding agents — product management, architecture, engineering, QA, and an orchestrator that drives it all to completion.
 
 ## Install
 
 ```bash
-npx agents-io add goblin-systems/agnts-team
+npx agents-io@latest add goblin-systems/agents-io-team
 ```
 
 Installs into whichever AI coding tools you use (OpenCode, Claude Code, Codex, Kiro).
+
+Use `npx agents-io@latest ...` when you want `npx` to force the latest published `agents-io` CLI version.
 
 ## Agents
 
@@ -42,7 +44,7 @@ Installs into whichever AI coding tools you use (OpenCode, Claude Code, Codex, K
 Install `manage` and the subagents you need:
 
 ```bash
-npx agents-io add goblin-systems/agnts-team
+npx agents-io@latest add goblin-systems/agents-io-team
 ```
 
 Select `manage` and whichever specialists fit your stack. Then start a session in your AI coding tool and give `@Manage` a goal — it coordinates the rest of the team from there.
@@ -52,6 +54,6 @@ Select `manage` and whichever specialists fit your stack. Then start a session i
 To install a single agent without the interactive picker, use the `--path` flag:
 
 ```bash
-npx agents-io add goblin-systems/agnts-team --path typescript-software-engineer
-npx agents-io add goblin-systems/agnts-team --path quality-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path typescript-software-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path quality-engineer
 ```

@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add goblin-systems/performance-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path performance-engineer
 ```
 
 ## What it does

@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add goblin-systems/technical-writer
+npx agents-io@latest add goblin-systems/agents-io-team --path technical-writer
 ```
 
 ## What it does

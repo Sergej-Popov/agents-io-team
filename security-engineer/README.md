@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add goblin-systems/security-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path security-engineer
 ```
 
 ## What it does

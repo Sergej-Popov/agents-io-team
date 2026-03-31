@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add {github-user}/product-manager
+npx agents-io@latest add goblin-systems/agents-io-team --path product-manager
 ```
 
 ## What it does

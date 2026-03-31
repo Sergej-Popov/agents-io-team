@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add {github-user}/typescript-software-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path typescript-software-engineer
 ```
 
 ## What it does

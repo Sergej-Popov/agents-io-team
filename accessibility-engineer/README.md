@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add goblin-systems/accessibility-engineer
+npx agents-io@latest add goblin-systems/agents-io-team --path accessibility-engineer
 ```
 
 ## What it does

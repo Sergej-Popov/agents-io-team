@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add goblin-systems/data-analyst
+npx agents-io@latest add goblin-systems/agents-io-team --path data-analyst
 ```
 
 ## What it does

@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add {github-user}/technical-program-manager
+npx agents-io@latest add goblin-systems/agents-io-team --path technical-program-manager
 ```
 
 ## What it does

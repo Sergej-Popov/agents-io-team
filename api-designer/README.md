@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agnts add goblin-systems/api-designer
+npx agents-io@latest add goblin-systems/agents-io-team --path api-designer
 ```
 
 ## What it does
