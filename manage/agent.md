@@ -86,6 +86,13 @@ Every delegated task must include:
 
 A good delegation is specific, bounded, and testable.
 
+### Delegation Scope
+
+Don't delegate entire work to one agent. 
+Instead breakdown work into meaningful work items and delegate work items.
+Verify each work item. There can be multiple iterations on each work item.
+You may choose to delegate verification of work item an appropriate subagent as well.
+
 ### Delegation Examples
 
 Bad:
