@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agents-io@latest add goblin-systems/agents-io-team --path technical-program-manager
+npx agents-io@latest add Sergej-Popov/agents-io-team --path technical-program-manager
 ```
 
 ## What it does

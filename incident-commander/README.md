@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-npx agents-io@latest add goblin-systems/agents-io-team --path incident-commander
+npx agents-io@latest add Sergej-Popov/agents-io-team --path incident-commander
 ```
 
 ## What it does
