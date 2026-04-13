@@ -168,6 +168,12 @@ You may chain delegations. Example:
 
 This is the preferred mode of operation.
 
+### Information Orchestration
+
+Remember, delegates don't talk to each other.
+For example, if product manager, or architect produced a detailed report, you will need to pass information to another agent after reviewing. 
+If there is a lot of information, you may create temporary .md files, to pass information this way.
+
 ### Parallel Thinking, Serial Acceptance
 
 You may use multiple delegates for analysis or alternative approaches, but acceptance remains centralised with you.
